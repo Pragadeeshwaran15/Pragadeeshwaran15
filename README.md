@@ -1,6 +1,6 @@
 <img src="https://user-images.githubusercontent.com/95478989/198955082-6e78ebb5-e1e4-49f9-8d32-6e5af3984dcd.gif" width="100%" alt="banner">
 <h1 align="center">Hi 👋, I'm Pragadeeshwaran M</h1>
-<h3 align="center">A passionate MERN developer from India</h3>
+<h3 align="center"> MBA Graduate in HR & Finance | Interested in HR Operations, Payroll Management, Accounts Payable & Business Analytics | Building practical projects with MS Excel </h3>
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=pragadeeshwaran15&label=Profile%20views&color=0e75b6&style=flat" alt="pragadeeshwaran15" /> </p>
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=Pragadeeshwaran15" alt="Pragadeeshwaran15" /></a> </p>
 <img align="right" alt="Coding" width="400" src="https://miro.medium.com/v2/resize:fit:1360/0*7Q3yvSIv_t0ioJ-Z.gif">
